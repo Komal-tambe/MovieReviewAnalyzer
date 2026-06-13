@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Movie Sentiment Analyzer</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <h1>🎬 Movie Review Sentiment Analyzer</h1>
+
+    <p class="subtitle">
+        Discover whether a movie review is Positive or Negative using Machine Learning
+    </p>
+
+    <textarea
+        id="review"
+        placeholder="Type your movie review here..."
+        maxlength="500"
+    ></textarea>
+
+    <div class="counter">
+        <span id="count">0</span>/500
+    </div>
+
+    <button onclick="analyzeReview()">
+        Analyze Review
+    </button>
+
+    <div id="resultCard" class="result-card">
+
+        <h2 id="resultText">
+            Waiting for Review...
+        </h2>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
